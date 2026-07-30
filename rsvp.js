@@ -78,7 +78,7 @@ MODE B: googleForm
 
 const RSVP_CONFIG = {
   mode: "appsScript", // "appsScript" or "googleForm"
-  endpoint: "https://script.google.com/macros/s/AKfycbzG6aP-Ocb2duRHYYjdqB8-FfSFEmaj3HdsPR1KdhTxjxXBC1umf1s-KR-sYoNdv0IrgA/exec",
+  endpoint: "https://script.google.com/macros/s/AKfycbyQ1aqhNXpeYp9zq01O-mj2xnq0YJyR_D-wWiYsFR8GJgApuJQHuoZCPs-rWuuTd0W_yg/exec",
   fieldMap: {
     fullName: "entry.1111111111",
     contactNumber: "entry.2222222222",
