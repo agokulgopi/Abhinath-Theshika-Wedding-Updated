@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Abhinath & Theshika Wedding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Smooth Scroll & Animation Libraries -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-container">
+        <div class="header-bg"></div>
+        <div class="overlay"></div>
+    </div>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="events.html" class="nav-link active">Events</a>
+            <a href="travel.html" class="nav-link">Travel &amp; Stay</a>
+            <a href="faq.html" class="nav-link">Q&amp;A</a>
+            <a href="rsvp.html" class="nav-link">RSVP</a>
+        </div>
+    </nav>
+
+    <main class="content-wrapper">
+        <section class="page-hero">
+            <div class="page-hero-card glass-panel fade-in">
+                <h1>The Celebrations</h1>
+                <p>Three beautiful events, one unforgettable weekend.</p>
+            </div>
+        </section>
+
+        <section class="events-section section-padding">
+            <div class="timeline-container fade-in glass-panel">
+                <h2 class="timeline-title">Weekend Flow at a Glance</h2>
+                <div class="timeline-flow">
+                    <div class="timeline-step">
+                        <span class="timeline-step-badge">1</span>
+                        <div class="timeline-step-info">
+                            <h4>Welcome Brunch</h4>
+                            <p class="timeline-step-date">Sat, 5 Dec &bull; 11:00 AM</p>
+                        </div>
+                    </div>
+                    <div class="timeline-arrow" aria-hidden="true">&rarr;</div>
+                    <div class="timeline-step">
+                        <span class="timeline-step-badge">2</span>
+                        <div class="timeline-step-info">
+                            <h4>Sangeet</h4>
+                            <p class="timeline-step-date">Sat, 5 Dec &bull; 7:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="timeline-arrow" aria-hidden="true">&rarr;</div>
+                    <div class="timeline-step">
+                        <span class="timeline-step-badge">3</span>
+                        <div class="timeline-step-info">
+                            <h4>Wedding</h4>
+                            <p class="timeline-step-date">Sun, 6 Dec &bull; 10:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card fade-in glass-panel">
+                    <div class="event-header">
+                        <h3>Welcome Brunch</h3>
+                        <p class="event-date">Saturday, 5 December</p>
+                        <p class="event-time">11:00 AM – 2:30 PM</p>
+                    </div>
+                    <div class="event-body">
+                        <p class="event-description">A relaxed start to the weekend. Grab a cup of tea, snack on some light bites, and get to know the rest of the guests before things get busy. A buffet lunch follows, so come with an appetite.</p>
+                        <div class="detail-row">
+                            <span class="icon">📍</span>
+                            <div class="detail-text">
+                                <strong>Venue: TBC, Le Meridien</strong>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Le+Meridien+Kochi" target="_blank" rel="noopener noreferrer" class="map-link">View Location</a>
+                            </div>
+                        </div>
+                        <div class="detail-row attire-row">
+                            <span class="icon">✨</span>
+                            <div class="detail-text">
+                                <strong>Attire</strong>
+                                <p>Casual, light clothing</p>
+                                <img src="Images/Welcome_Brunch_Attire.jpeg" alt="Welcome Brunch Attire Inspiration" class="attire-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card fade-in glass-panel">
+                    <div class="event-header">
+                        <h3>Sangeet</h3>
+                        <p class="event-date">Saturday, 5 December</p>
+                        <p class="event-time">7:00 PM</p>
+                    </div>
+                    <div class="event-body">
+                        <p class="event-description">An evening of music, performances, and dancing as we count down to the wedding day. Wear something you can move in, traditional or western, whatever feels like you.</p>
+                        <div class="detail-row">
+                            <span class="icon">📍</span>
+                            <div class="detail-text">
+                                <strong>Oman Hall, Le Meridien</strong>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Le+Meridien+Kochi" target="_blank" rel="noopener noreferrer" class="map-link">View Location</a>
+                            </div>
+                        </div>
+                        <div class="detail-row attire-row">
+                            <span class="icon">✨</span>
+                            <div class="detail-text">
+                                <strong>Attire</strong>
+                                <p>Traditional Indian Or Western Clothing</p>
+                                <p>Women: Lehengas, Sarees, or Ball gowns</p>
+                                <p>Men: Kurtas, Sherwanis, Suits / Tuxedos</p>
+                                <p class="color-note">Colors: Darker shades encouraged</p>
+                                <img src="Images/Sangeet_attire.png" alt="Sangeet Attire Inspiration" class="attire-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card fade-in glass-panel">
+                    <div class="event-header">
+                        <h3>Wedding</h3>
+                        <p class="event-date">Sunday, 6 December</p>
+                        <p class="event-time">10:00 AM</p>
+                    </div>
+                    <div class="event-body">
+                        <p class="event-description">We're tying the knot in a traditional ceremony, with all the rituals and blessings that come with it. Come be part of the morning as we start this new chapter, then join us for a banana leaf lunch (Sadya) right after.</p>
+                        <div class="detail-row">
+                            <span class="icon">📍</span>
+                            <div class="detail-text">
+                                <strong>MFAR Lawn, Le Meridien</strong>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Le+Meridien+Kochi" target="_blank" rel="noopener noreferrer" class="map-link">View Location</a>
+                            </div>
+                        </div>
+                        <div class="detail-row attire-row">
+                            <span class="icon">✨</span>
+                            <div class="detail-text">
+                                <strong>Attire</strong>
+                                <p>Traditional South Indian Clothing</p>
+                                <p>Women: Sarees, Kurtas</p>
+                                <p>Men: Kurtas, Veshtis</p>
+                                <p class="color-note">Colors: White, Golds, Deep Reds, Emerald Greens, Mustard Yellows, Royal Blues welcome</p>
+                                <img src="Images/Wedding_attire.png" alt="Wedding Attire Inspiration" class="attire-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-actions" style="margin-top: 4rem; text-align: center;">
+                <a href="rsvp.html" class="btn primary-btn">RSVP Now</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="section-padding footer-inner">
+            <a href="https://thestoryarc.in/" target="_blank" rel="noopener noreferrer">
+                <img src="https://thestoryarc.in/wp-content/uploads/2025/10/Story-Arc-Logo-01-6-2.png" alt="Story Arc wedding planners logo" class="planner-logo">
+            </a>
+            <div class="footer-text">
+                <p>Need any help before or during the wedding? Please reach out to our wedding planners, Story Arc.</p>
+                <p>RSVP Contact: <a href="tel:+917358347422">+91 73583 47422</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
